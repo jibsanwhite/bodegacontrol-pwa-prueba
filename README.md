@@ -128,3 +128,11 @@ Prueba (Fase 1 + Fase 2: turnos y dependientes + Respaldo en la nube
 v1). La base de los teléfonos con Fase 1 se migra sola al abrir la app
 (tablas nuevas y columna turno_id; las ventas viejas quedan sin turno,
 legibles).
+
+## Licencia
+
+**Propietaria, todos los derechos reservados.** Ver [LICENSE](LICENSE).
+
+- Se puede usar la aplicación publicada y leer el código.
+- No se puede copiar, modificar, redistribuir ni revender.
+- El uso comercial por parte de un tercero requiere licencia aparte.

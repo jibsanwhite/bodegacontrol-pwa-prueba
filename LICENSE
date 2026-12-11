@@ -1,0 +1,35 @@
+# Licencia de BodegaControl
+
+Copyright © 2026 D.J. Todos los derechos reservados.
+
+Este repositorio contiene el código de la aplicación BodegaControl en su versión
+web instalable (PWA): ventas, fiados, stock, turnos y cierre de caja.
+
+## Qué puedes hacer sin pedir permiso
+
+- **Usar la aplicación publicada** desde el navegador, para tu propio negocio o
+  para el de un cliente, sin crear ninguna cuenta en este repositorio.
+- **Abrir y leer el código** para conocer cómo funciona, evaluarlo o auditar su
+  seguridad y su manejo de datos.
+- **Enlazar** a la aplicación publicada desde tu web, tus redes o tus
+  publicaciones.
+
+## Qué no puedes hacer sin autorización escrita
+
+- Copiar, modificar o reutilizar el código, en todo o en parte, para publicar
+  otro programa, una demo o un servicio propio.
+- Redistribuir el código o versiones derivadas, gratuitas o de pago.
+- Vender, sublicenciar o alojar esta aplicación para terceros como si fuera
+  tuya.
+- Usar el nombre BodegaControl o sus logotipos para presentar un producto
+  ajeno.
+
+## Sin garantía
+
+El software se ofrece «tal cual», sin garantía de ningún tipo, expresa o
+implícita. Los datos viven en el dispositivo del usuario: en ningún caso el
+autor responde de pérdidas de datos o de negocio derivadas de su uso.
+
+## Contacto
+
+Para permisos o licencias comerciales: https://github.com/jibsanwhite
